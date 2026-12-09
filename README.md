@@ -229,7 +229,7 @@ Reset clears CTRL, LOAD, COUNT, and STATUS.
 
 7. Repository Structure
 
-APB_Timer/
+**APB_Timer/
 ├── README.md
 ├── .gitignore
 ├── rtl/
@@ -240,8 +240,9 @@ APB_Timer/
 │   ├── run_sim.sh
 │   └── waveform.vcd
 └── docs/
-    └── block_diagram.png
-File Descriptions
+    └── block_diagram.png**
+    
+**File Descriptions**
 
 rtl/apb_timer.v — APB slave RTL and register interface
 
@@ -254,7 +255,8 @@ sim/waveform.vcd — Simulation waveform output
 docs/block_diagram.png — Block-level architecture diagram
 
 README.md — Technical documentation 
-8. Tools Used
+
+**8. Tools Used**
 
 Tool
 
@@ -280,9 +282,9 @@ Git
 
 Version control
 
-Engineering Takeaway
+**Engineering Takeaway**
 This project demonstrates the basic structure of a memory-mapped peripheral interface and the relationship between a bus protocol, register bank, RTL implementation, and verification environment.
 
 The most important engineering lesson is that successful compilation and basic readback do not establish full protocol correctness. A robust IP block requires a defined interface contract, accurate register semantics, negative testing, protocol assertions, and verification of corner cases.
 
-Project Status: APB-style register interface implemented and simulated. Countdown timer functionality remains a future extension.
+**Project Status**: APB-style register interface implemented and simulated. Countdown timer functionality remains a future extension.
